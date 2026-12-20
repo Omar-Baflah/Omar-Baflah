@@ -10,7 +10,7 @@ I build LLM applications end to end: agents, retrieval, speech, and the APIs and
 
 - **[technical-support-agent](https://github.com/Omar-Baflah/technical-support-agent)**: a LangGraph support agent that routes requests across tools and exposes an OpenAI-compatible API, with held-out quality gates for its models.
   `LangGraph` `FastAPI` `scikit-learn` `Docker`
-- **[Arabic ASR dataset pipeline](https://github.com/Omar-Baflah/Scraping)**: a resumable pipeline that turns YouTube audio into Arabic transcripts, using VAD segmentation and two ASR models that cross-check each other.
+- **[arabic-asr-dataset-pipeline](https://github.com/Omar-Baflah/arabic-asr-dataset-pipeline)**: a resumable pipeline that turns YouTube audio into Arabic transcripts, using VAD segmentation and two ASR models that cross-check each other.
   `yt-dlp` `Silero VAD` `faster-whisper`
 
 #### Tools
